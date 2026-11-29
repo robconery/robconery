@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-28T22:18:32.116Z",
+  "updated": "2026-11-29T02:43:58.943Z",
   "buoy": {
     "station": "51211",
-    "feet": 2.3,
+    "feet": 2.6,
     "period": 14,
     "direction": "SSE",
-    "waterF": 77,
-    "observed": "2026-11-28T21:30:00Z"
+    "waterF": 78,
+    "observed": "2026-11-29T02:00:00Z"
   },
   "sunset": "5:49 pm",
   "newsletter": {
     "title": "Throw the prototype away or polish it?",
     "link": "https://a.bigmachine.io/throw-the-prototype-away-or-polish-it",
-    "date": "2026-11-23T22:08:17.000Z"
+    "date": "2026-11-23T22:40:07.000Z"
   },
   "video": {
     "title": "Do Bots Dream of Writing Code?",
