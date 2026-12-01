@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T10:17:29.056Z",
+  "updated": "2026-12-01T22:24:02.810Z",
   "buoy": {
     "station": "51211",
-    "feet": 3.9,
+    "feet": 3.6,
     "period": 6,
     "direction": "SE",
     "waterF": 79,
-    "observed": "2026-12-01T09:30:00Z"
+    "observed": "2026-12-01T21:30:00Z"
   },
   "sunset": "5:49 pm",
   "newsletter": {
@@ -15,8 +15,8 @@
     "date": "2026-11-30T21:22:09.000Z"
   },
   "video": {
-    "title": "Do Bots Dream of Writing Code?",
-    "link": "https://www.youtube.com/watch?v=ppgi-JdQZdY",
-    "date": "2026-11-18T22:46:29.000Z"
+    "title": "How to Review AI-Written Code Without Reading Every Line",
+    "link": "https://www.youtube.com/watch?v=p14xi3Ea3rA",
+    "date": "2026-12-01T21:22:38.000Z"
   }
 }
