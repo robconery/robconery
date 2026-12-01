@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-30T15:05:35.580Z",
+  "updated": "2026-12-01T06:19:06.432Z",
   "buoy": {
     "station": "51211",
-    "feet": 2.6,
-    "period": 13,
-    "direction": "SSE",
+    "feet": 3.9,
+    "period": 6,
+    "direction": "SE",
     "waterF": 79,
-    "observed": "2026-11-30T14:30:00Z"
+    "observed": "2026-12-01T05:30:00Z"
   },
   "sunset": "5:49 pm",
   "newsletter": {
-    "title": "Throw the prototype away or polish it?",
-    "link": "https://a.bigmachine.io/throw-the-prototype-away-or-polish-it",
-    "date": "2026-11-23T22:40:07.000Z"
+    "title": "Do Bots Cause More Work?",
+    "link": "https://a.bigmachine.io/do-bots-cause-more-work",
+    "date": "2026-11-30T21:22:09.000Z"
   },
   "video": {
     "title": "Do Bots Dream of Writing Code?",
