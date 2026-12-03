@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02T17:07:21.565Z",
+  "updated": "2026-12-03T03:35:37.219Z",
   "buoy": {
     "station": "51211",
-    "feet": 3,
+    "feet": 3.3,
     "period": 6,
     "direction": "SE",
     "waterF": 79,
-    "observed": "2026-12-02T16:30:00Z"
+    "observed": "2026-12-03T03:00:00Z"
   },
-  "sunset": "5:49 pm",
+  "sunset": "5:50 pm",
   "newsletter": {
     "title": "Do Bots Cause More Work?",
     "link": "https://a.bigmachine.io/do-bots-cause-more-work",
