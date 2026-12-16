@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T15:13:10.103Z",
+  "updated": "2026-12-16T22:50:28.069Z",
   "buoy": {
     "station": "51211",
-    "feet": 3.6,
+    "feet": 3.3,
     "period": 6,
     "direction": "SE",
     "waterF": 78,
-    "observed": "2026-12-16T14:30:00Z"
+    "observed": "2026-12-16T22:00:00Z"
   },
   "sunset": "5:53 pm",
   "newsletter": {
@@ -15,8 +15,8 @@
     "date": "2026-12-14T20:59:34.000Z"
   },
   "video": {
-    "title": "How to Review AI-Written Code Without Reading Every Line",
-    "link": "https://www.youtube.com/watch?v=p14xi3Ea3rA",
-    "date": "2026-12-01T21:22:38.000Z"
+    "title": "What Should I Build? 5 Ways AI Finds Your Next App Idea",
+    "link": "https://www.youtube.com/watch?v=1VQ1Bwrm94Y",
+    "date": "2026-12-16T21:46:54.000Z"
   }
 }

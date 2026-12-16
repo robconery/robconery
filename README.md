@@ -1,7 +1,7 @@
 <img alt="Coral Cutouts: an abstract turquoise wave, angular purple mountains, and yellow sunbeams beneath cream clouds." src="assets/banner.svg" width="100%">
 
 <!-- surf:start -->
-Oʻahu right now: **3.6 ft** swell at 6 s out of the SE on the south shore buoy, water 78°F. Sunset 5:53 pm HST. <sub>Updated Dec 16, 5:13 am HST</sub>
+Oʻahu right now: **3.3 ft** swell at 6 s out of the SE on the south shore buoy, water 78°F. Sunset 5:53 pm HST. <sub>Updated Dec 16, 12:50 pm HST</sub>
 <!-- surf:end -->
 
 Hi, I'm Rob. I help software teams adopt AI so they can build better software, and I've spent 20 years teaching developers through books, courses, videos, and conference talks. I live in Honolulu, where I run [Big Machine](https://bigmachine.io) and I'm building [Kōlea](https://kolea.pro).
@@ -37,7 +37,7 @@ Code I'm keeping warm right now:
 
 <!-- latest:start -->
 - Newsletter: [Rebooting your programming career](https://a.bigmachine.io/rebooting-your-programming-career) <sub>Dec 14, 2026</sub>
-- Video: [How to Review AI-Written Code Without Reading Every Line](https://www.youtube.com/watch?v=p14xi3Ea3rA) <sub>Dec 1, 2026</sub>
+- Video: [What Should I Build? 5 Ways AI Finds Your Next App Idea](https://www.youtube.com/watch?v=1VQ1Bwrm94Y) <sub>Dec 16, 2026</sub>
 <!-- latest:end -->
 
 ## Where to Find Me
