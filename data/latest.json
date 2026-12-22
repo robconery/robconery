@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-21T22:47:22.655Z",
+  "updated": "2026-12-22T02:56:43.448Z",
   "buoy": {
     "station": "51211",
     "feet": 3.3,
     "period": 7,
     "direction": "SE",
     "waterF": 78,
-    "observed": "2026-12-21T22:00:00Z"
+    "observed": "2026-12-22T02:30:00Z"
   },
-  "sunset": "5:55 pm",
+  "sunset": "5:56 pm",
   "newsletter": {
     "title": "Rebooting your programming career",
     "link": "https://a.bigmachine.io/rebooting-your-programming-career",
