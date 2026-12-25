@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25T11:25:04.239Z",
+  "updated": "2026-12-25T21:00:22.498Z",
   "buoy": {
     "station": "51211",
-    "feet": 1.6,
-    "period": 14,
-    "direction": "SSE",
+    "feet": 2,
+    "period": 6,
+    "direction": "SE",
     "waterF": 77,
-    "observed": "2026-12-25T11:00:00Z"
+    "observed": "2026-12-25T20:30:00Z"
   },
   "sunset": "5:57 pm",
   "newsletter": {
